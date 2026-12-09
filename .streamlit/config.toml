@@ -1,0 +1,12 @@
+[server]
+# Uploads are processed in memory; keep them reasonably small.
+maxUploadSize = 50
+
+[browser]
+# Do not send usage statistics anywhere.
+gatherUsageStats = false
+
+[client]
+# Show only the error type to users, never data values from a traceback.
+showErrorDetails = "type"
+toolbarMode = "viewer"

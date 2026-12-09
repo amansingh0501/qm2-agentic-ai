@@ -1,0 +1,5 @@
+# Application dependencies (tested with Python 3.13)
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+plotly==7.2.0
